@@ -10,6 +10,7 @@ interface StackPageProps {
 /**
  * fixed full-screen panel stack with scroll-driven, spring-eased reveal
  * + 3D depth/dimming bonus as the layer gets covered
+ * 
  */
 export default function StackPage({ children, index, id }: StackPageProps) {
   const spacerRef = useRef<HTMLDivElement>(null);
@@ -18,6 +19,7 @@ export default function StackPage({ children, index, id }: StackPageProps) {
   const { scrollYProgress: entryProgress } = useScroll({
     target: spacerRef,
     offset: ["start end", "start start"],
+
   });
 
   const smoothEntry = useSpring(entryProgress, {
