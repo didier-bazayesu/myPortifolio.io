@@ -78,6 +78,89 @@ export const projects = [
   },
 ];
 
+export const allProjects = [
+  {
+    title: "StyleHub — Full-Stack E-Commerce Marketplace",
+    type: "Full-Stack",
+    tech: ["React", "NestJS", "Prisma", "PostgreSQL", "Stripe", "Tailwind CSS"],
+    description:
+      "A multi-role marketplace for customers, vendors, and administrators with payments, refunds, cancellations, and vendor management.",
+    links: [
+      { label: "Repository", url: "https://github.com/didier-bazayesu/stylehub" },
+      { label: "Live demo", url: "https://stylehub-pu8q.vercel.app/" },
+    ],
+  },
+  {
+    title: "Tabiya Hackathon — Occupation Mapping Platform",
+    type: "Full-Stack",
+    tech: ["React", "Node.js", "PostgreSQL", "Stripe", "Tailwind CSS"],
+    description:
+      "A hackathon-built platform for exploring and managing occupational data, developed with responsive UI flows and payment integration.",
+    links: [
+      {
+        label: "Repository",
+        url: "https://github.com/dosite-cyiza/Mapping-jobs-and-skills",
+      },
+      { label: "Live demo", url: "https://mapping-jobs-and-skills.vercel.app/" },
+    ],
+  },
+  {
+    title: "Ikimina — Savings Group Management Platform",
+    type: "Full-Stack",
+    tech: [
+      "React",
+      "NestJS",
+      "Prisma",
+      "PostgreSQL",
+      "JWT",
+      "TanStack Query",
+      "Zustand",
+    ],
+    description:
+      "A digital savings-group platform for monthly obligations, payment proofs, member statements, role-based access, and automatic penalties.",
+    links: [
+      {
+        label: "Repository",
+        url: "https://github.com/didier-bazayesu/ikimina-platform-backend",
+      },
+      {
+        label: "Frontend",
+        url: "https://github.com/didier-bazayesu/ikimina-platform-backend/tree/main/ikimina-platform-frontend",
+      },
+      {
+        label: "Backend",
+        url: "https://github.com/didier-bazayesu/ikimina-platform-backend/tree/main/ikmn-backend",
+      },
+    ],
+  },
+  {
+    title: "Car Sharing — Frontend",
+    type: "Frontend",
+    tech: ["Web Frontend"],
+    description:
+      "A frontend application for browsing and using a car-sharing platform.",
+    links: [
+      {
+        label: "Repository",
+        url: "https://github.com/didier-bazayesu/c9-rptumba-storm-car-sharing-frontend",
+      },
+    ],
+  },
+  {
+    title: "Car Sharing — Backend",
+    type: "Backend",
+    tech: ["Backend API"],
+    description:
+      "A backend service supporting the car-sharing platform.",
+    links: [
+      {
+        label: "Repository",
+        url: "https://github.com/didier-bazayesu/c9-rptumba-storm-car-sharing-backend",
+      },
+    ],
+  },
+];
+
 export const education = [
   {
     period: "2025 – 2027",

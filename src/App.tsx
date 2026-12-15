@@ -6,6 +6,7 @@ import Craft from "./sections/Craft";
 import Work from "./sections/Work";
 import IndexSection from "./sections/Index";
 import Colophon from "./sections/Colophon";
+import AllProjects from "./sections/AllProjects";
 
 import ProgressBar from "./components/ProgressBar";
 
@@ -14,6 +15,7 @@ const chapters = [
   { id: "profile", label: "Profile", node: <Profile /> },
   { id: "craft", label: "Craft", node: <Craft /> },
   { id: "work", label: "Work", node: <Work /> },
+  { id: "projects", label: "All Projects", node: <AllProjects /> },
   { id: "index", label: "Index", node: <IndexSection /> },
   { id: "colophon", label: "Colophon", node: <Colophon /> },
 ];

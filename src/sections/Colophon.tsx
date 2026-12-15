@@ -10,7 +10,7 @@ export default function Colophon() {
 
       <div>
         <span className="font-mono text-xs uppercase tracking-[0.3em] text-gold">
-          Chapter 05
+          Chapter 06
         </span>
         <h2 className="mb-6 font-display text-5xl leading-tight text-ink sm:text-7xl">
           Let's write

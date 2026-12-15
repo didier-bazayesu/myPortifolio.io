@@ -6,7 +6,7 @@ export default function IndexSection() {
       <div className="mx-auto grid w-full max-w-5xl gap-12 md:grid-cols-2">
         <div>
           <span className="font-mono text-xs uppercase tracking-[0.3em] text-gold">
-            Chapter 04
+            Chapter 05
           </span>
           <h2 className="mb-6 font-display text-4xl sm:text-5xl">Index</h2>
 
